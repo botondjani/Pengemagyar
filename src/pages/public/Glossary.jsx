@@ -42,7 +42,7 @@ export default function Glossary() {
   const exact = q && list.length === 1;
 
   return (
-    <PublicLayout topics={false}>
+    <PublicLayout>
       <div className="wrap narrow" style={{ maxWidth: 920 }}>
         <div className="page-head">
           <h1>Fogalomtár</h1>

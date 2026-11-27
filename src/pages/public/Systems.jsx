@@ -31,7 +31,7 @@ export default function Systems() {
   }, [hash]);
 
   return (
-    <PublicLayout topics={false}>
+    <PublicLayout>
       <section className="section" id="korszakok" style={{ scrollMarginTop: 72 }}>
         <div className="wrap">
           <div className="tiny" style={{ color: "var(--blue)", fontWeight: 600 }}>Irodalom · rendszerező</div>
