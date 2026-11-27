@@ -59,8 +59,7 @@ export default function Home() {
             </div>
           </div>
           <div className="portrait">
-            {/* A fotó Panni jóváhagyása után kerül ide: <img className="avatar" src="..." alt="Panni" /> */}
-            <div className="avatar" aria-hidden="true">P</div>
+            <img className="avatar" src={`${import.meta.env.BASE_URL}panni.jpg`} alt="Panni" width="240" height="240" fetchPriority="high" />
             <h3>Szia, Panni vagyok!</h3>
             <div className="small muted">Magyartanár, a PengeMagyar szerzője</div>
           </div>
